@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://skillo-wheat.vercel.app/sitemap.xml
